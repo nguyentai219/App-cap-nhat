@@ -1,0 +1,13 @@
+{
+  "app": "karaoke",
+  "versionName": "1.0.0",
+  "versionCode": 1,
+  "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/karaoke/HatKaraoke-1.0.0.apk",
+  "page": "https://github.com/nguyentai219/App-cap-nhat/tree/apk/karaoke",
+  "sha256": "cde6727166e411b2c3875c7a11131a9f91c87a978358846c109275ad3eca81c7",
+  "size": 160815,
+  "notes": "Bản đầu: karaoke YouTube cho tivi box. (Bản này chưa có tự cập nhật.)",
+  "mandatory": false,
+  "date": "2026-12-11T23:27:28Z",
+  "previous": null
+}
