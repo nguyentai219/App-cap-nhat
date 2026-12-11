@@ -1,7 +1,9 @@
 #!/bin/bash
 # Phát hành 1 phiên bản APK lên repo nguyentai219/App-cap-nhat để app TỰ CẬP NHẬT.
 #   cong-cu/phat-hanh.sh <app> <file.apk> <versionName> <versionCode> "<ghi chú thay đổi>" [--bat-buoc]
-#   <app>: tube | karaoke | tai-video      (app đọc <app>/latest.json trên nhánh main mỗi 6 giờ)
+#   <app>: mã app = tên thư mục, chữ thường không dấu, nối bằng gạch ngang (tube, karaoke, tai-video, app-moi…) — PHẢI trùng chuỗi
+#          truyền vào new Updater(this, "<app>", …) trong app. App đọc <app>/latest.json trên nhánh main mỗi 6 giờ.
+#   Biến tuỳ chọn: TEN_APP="Tên hiển thị" (mặc định theo mã app), TEN_FILE="TienTo" (tên file APK = TienTo-<versionName>.apk).
 #   --bat-buoc: bản cập nhật BẮT BUỘC (hộp hỏi không có "Để sau") — CHỈ khi người dùng yêu cầu.
 # Cách lưu (phiên Claude Code không được tạo Releases): APK nằm ở NHÁNH `apk`, mỗi lần phát hành nhánh này được GHI ĐÈ bằng 1 commit
 # duy nhất chỉ chứa 2 bản mới nhất của mỗi app (bản mới + bản vừa bị thay thế) → bản cũ hơn tự xoá, lịch sử không tích luỹ, repo không phình.
@@ -11,12 +13,16 @@ set -euo pipefail
 R=nguyentai219/App-cap-nhat
 APP=${1:?app}; APK=${2:?apk}; VN=${3:?versionName}; VC=${4:?versionCode}; NOTES=${5:-}; MUST=false
 [ "${6:-}" = "--bat-buoc" ] && MUST=true
-case "$APP" in tube|karaoke|tai-video) ;; *) echo "app phải là tube | karaoke | tai-video"; exit 1;; esac
+[[ "$APP" =~ ^[a-z0-9]+(-[a-z0-9]+)*$ ]] || { echo "mã app chỉ gồm chữ thường không dấu, số, gạch ngang (VD tai-video)"; exit 1; }
+[[ "$VC" =~ ^[0-9]+$ ]] || { echo "versionCode phải là số"; exit 1; }
 [ -f "$APK" ] || { echo "không thấy $APK"; exit 1; }
 APK=$(readlink -f "$APK")
 cd "$(dirname "$0")/.."
-NAME_FILE=$(case "$APP" in tube) echo "Tube-$VN.apk";; karaoke) echo "HatKaraoke-$VN.apk";; tai-video) echo "TaiNhacVideo-$VN.apk";; esac)
-TITLE=$(case "$APP" in tube) echo "Tube";; karaoke) echo "Hát Karaoke";; tai-video) echo "Tải Nhạc Video";; esac)
+PREFIX=${TEN_FILE:-$(case "$APP" in tube) echo Tube;; karaoke) echo HatKaraoke;; tai-video) echo TaiNhacVideo;; *) echo "$APP";; esac)}
+NAME_FILE="$PREFIX-$VN.apk"
+TITLE=${TEN_APP:-$(case "$APP" in tube) echo "Tube";; karaoke) echo "Hát Karaoke";; tai-video) echo "Tải Nhạc Video";; *) echo "$APP";; esac)}
+# chặn phát hành nhầm: versionCode phải LỚN HƠN bản đang mới nhất (trừ khi phát hành lại đúng bản đó)
+if [ -f "$APP/latest.json" ]; then CUR=$(jq -r .versionCode "$APP/latest.json"); [ "$VC" -ge "$CUR" ] || { echo "versionCode $VC nhỏ hơn bản đang có $CUR — dừng"; exit 1; }; fi
 SHA=$(sha256sum "$APK" | cut -d' ' -f1); SIZE=$(stat -c %s "$APK")
 URL="https://raw.githubusercontent.com/$R/apk/$APP/$NAME_FILE"
 PAGE="https://github.com/$R/tree/apk/$APP"
