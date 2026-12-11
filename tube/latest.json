@@ -1,13 +1,18 @@
 {
   "app": "tube",
-  "versionName": "1.7.4",
-  "versionCode": 39,
-  "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/tube/Tube-1.7.4.apk",
+  "versionName": "1.7.5",
+  "versionCode": 40,
+  "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/tube/Tube-1.7.5.apk",
   "page": "https://github.com/nguyentai219/App-cap-nhat/tree/apk/tube",
-  "sha256": "026b54fcae17e7eefeb28ea88d9280a89c8c0ad03accdfc5fcc6b31c1ed9175e",
-  "size": 764658,
-  "notes": "Khoá cảm ứng trình phát: ổ khoá tự ẩn sau 5 giây, chạm màn hình hiện lại. (Bản này chưa có tự cập nhật.)",
+  "sha256": "869711c719efc61400e6cecf99a7fae9b7581d3f32656ba28726735e0ba6913f",
+  "size": 772850,
+  "notes": "Thêm TỰ CẬP NHẬT: app tự kiểm tra bản mới mỗi 6 giờ, tự tải sẵn và hỏi cài; nút Kiểm tra cập nhật trong Cài đặt.",
   "mandatory": false,
-  "date": "2026-12-11T23:27:06Z",
-  "previous": null
+  "date": "2026-12-11T23:27:23Z",
+  "previous": {
+    "versionName": "1.7.4",
+    "versionCode": 39,
+    "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/tube/Tube-1.7.4.apk",
+    "sha256": "026b54fcae17e7eefeb28ea88d9280a89c8c0ad03accdfc5fcc6b31c1ed9175e"
+  }
 }
