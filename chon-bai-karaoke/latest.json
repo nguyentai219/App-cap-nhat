@@ -1,0 +1,13 @@
+{
+  "app": "chon-bai-karaoke",
+  "versionName": "1.0.3",
+  "versionCode": 1,
+  "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/chon-bai-karaoke/ChonBaiKaraoke-1.0.3.apk",
+  "page": "https://github.com/nguyentai219/App-cap-nhat/tree/apk/chon-bai-karaoke",
+  "sha256": "8ece32f8765d68904a27b1f5c444003fc03c16a037e45f02e2d6c5545ed5438f",
+  "size": 74600,
+  "notes": "App con chọn bài trên điện thoại.",
+  "mandatory": false,
+  "date": "2026-12-12T00:28:09Z",
+  "previous": null
+}
