@@ -1,13 +1,18 @@
 {
   "app": "tai-video",
-  "versionName": "1.0.7",
-  "versionCode": 8,
-  "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/tai-video/TaiNhacVideo-1.0.7.apk",
+  "versionName": "1.0.8",
+  "versionCode": 9,
+  "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/tai-video/TaiNhacVideo-1.0.8.apk",
   "page": "https://github.com/nguyentai219/App-cap-nhat/tree/apk/tai-video",
-  "sha256": "d8c8a411ba2c28e9fb579180b74eb36a90217f1d8e1068a00ad88c32b15f2c7c",
-  "size": 744300,
-  "notes": "Khoá cảm ứng trình phát (bản trước khi có tự cập nhật)",
+  "sha256": "ce064f7e8416bd9032600abc0ec9e325d5e5348a7c4e44cce443e9da3b636be2",
+  "size": 752492,
+  "notes": "Thêm tự cập nhật: app tự kiểm tra bản mới mỗi 6 giờ, tự tải và hỏi cài; nút Kiểm tra cập nhật trong Cài đặt",
   "mandatory": false,
-  "date": "2026-12-12T01:16:42Z",
-  "previous": null
+  "date": "2026-12-12T01:17:08Z",
+  "previous": {
+    "versionName": "1.0.7",
+    "versionCode": 8,
+    "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/tai-video/TaiNhacVideo-1.0.7.apk",
+    "sha256": "d8c8a411ba2c28e9fb579180b74eb36a90217f1d8e1068a00ad88c32b15f2c7c"
+  }
 }
