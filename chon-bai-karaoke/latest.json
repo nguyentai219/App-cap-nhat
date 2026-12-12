@@ -1,13 +1,18 @@
 {
   "app": "chon-bai-karaoke",
-  "versionName": "1.0.3",
-  "versionCode": 1,
-  "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/chon-bai-karaoke/ChonBaiKaraoke-1.0.3.apk",
+  "versionName": "1.0.4",
+  "versionCode": 2,
+  "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/chon-bai-karaoke/ChonBaiKaraoke-1.0.4.apk",
   "page": "https://github.com/nguyentai219/App-cap-nhat/tree/apk/chon-bai-karaoke",
-  "sha256": "8ece32f8765d68904a27b1f5c444003fc03c16a037e45f02e2d6c5545ed5438f",
-  "size": 74600,
-  "notes": "App con chọn bài trên điện thoại.",
+  "sha256": "672fcff680ac4120521d085b7efd5e3b204069493ac7d745cfd1132eb2a98bc7",
+  "size": 86888,
+  "notes": "Thêm tự cập nhật: tự kiểm tra bản mới mỗi 6 giờ, nút Kiểm tra cập nhật app ở màn chọn tivi.",
   "mandatory": false,
-  "date": "2026-12-12T00:28:09Z",
-  "previous": null
+  "date": "2026-12-12T00:28:14Z",
+  "previous": {
+    "versionName": "1.0.3",
+    "versionCode": 1,
+    "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/chon-bai-karaoke/ChonBaiKaraoke-1.0.3.apk",
+    "sha256": "8ece32f8765d68904a27b1f5c444003fc03c16a037e45f02e2d6c5545ed5438f"
+  }
 }
