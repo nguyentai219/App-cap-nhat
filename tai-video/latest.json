@@ -1,0 +1,13 @@
+{
+  "app": "tai-video",
+  "versionName": "1.0.7",
+  "versionCode": 8,
+  "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/tai-video/TaiNhacVideo-1.0.7.apk",
+  "page": "https://github.com/nguyentai219/App-cap-nhat/tree/apk/tai-video",
+  "sha256": "d8c8a411ba2c28e9fb579180b74eb36a90217f1d8e1068a00ad88c32b15f2c7c",
+  "size": 744300,
+  "notes": "Khoá cảm ứng trình phát (bản trước khi có tự cập nhật)",
+  "mandatory": false,
+  "date": "2026-12-12T01:16:42Z",
+  "previous": null
+}
