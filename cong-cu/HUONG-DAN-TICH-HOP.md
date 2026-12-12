@@ -14,8 +14,10 @@
     (bản mới + bản vừa bị thay thế) → bản cũ hơn tự xoá, repo không phình.
   - Phiên Claude Code **không tạo được GitHub Releases** (lỗi 403) → vì vậy dùng nhánh `apk`.
 - Trong app (`Updater.java`):
-  1. Tự kiểm tra `https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/main/<mã-app>/latest.json` **mỗi 6 giờ** (nhớ lần kiểm tra
-     trước; mở app nhiều lần trong 6 giờ không kiểm tra lại). Nút **"Kiểm tra cập nhật"** trong Cài đặt → kiểm tra ngay.
+  1. Tự kiểm tra `https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/main/<mã-app>/latest.json` **mỗi lần mở app** (sau ~30 giây,
+     lúc app đã chạy ổn định) và 6 giờ / lần nếu app mở lâu. Nút **"Kiểm tra cập nhật"** trong Cài đặt → kiểm tra ngay; tải xong bản mới
+     thì nút đổi thành **"Cập nhật ngay"** (bấm là mở màn hình cài). (Từ mẫu Tube 1.7.8 — bản mẫu cũ chỉ kiểm tra 6 giờ / lần và hộp hỏi
+     hiện ở màn chính PHÍA SAU màn Cài đặt nên người dùng không thấy: app nào đã tích hợp bản cũ hãy chép lại Updater.java.mau + làm Bước 4 mới.)
   2. `versionCode` trên mạng lớn hơn bản đang cài → **tự tải APK** ở chế độ nền → kiểm tra **SHA-256**, **đúng tên gói**, **số phiên bản
      lớn hơn**, **ký đúng khoá của app đang cài** (sai bất kỳ → xoá, không cài).
   3. Lúc app **rảnh** (không đang phát / đang hát / đang làm việc quan trọng) → hộp **"Cập nhật ngay / Để sau"** → màn hình cài của Android
@@ -90,23 +92,37 @@ if (updater != null) updater.onResume();
 | Hát Karaoke | `karaoke` | `wantVid != null` (đang hát) | `KLog.log(m)` |
 | **Tải Nhạc Video (đề xuất)** | `tai-video` | `isPlayingNow() \|\| customView != null` (đang phát video ở tab YouTube / tab Phát, đang toàn màn hình). Việc TẢI chạy nền KHÔNG tính là bận — cài bản mới thì Android tắt app, lần mở sau các mục đang tải tự tải tiếp | `Diag.log(Diag.P, m)` |
 
-### Bước 4 — Nút "Kiểm tra cập nhật" trong Cài đặt
-- Bấm → `updater.check(true)` (kiểm tra ngay, báo kết quả kể cả khi đang là bản mới nhất, hỏi cài ngay kể cả đã bấm "Để sau").
-- Dòng trạng thái: `updater.status()` (VD "Đang dùng bản mới nhất 1.7.5 (kiểm tra lúc 10:00 11/12)").
-- Cài đặt dựng bằng Java (như Tube / Tải Nhạc Video `SettingsActivity`):
+### Bước 4 — Nút "Kiểm tra cập nhật" / "Cập nhật ngay" trong Cài đặt
+- Bấm → nếu `updater.isReady()` (đã tải xong bản mới) thì `updater.install()` (mở màn hình cài), ngược lại `updater.check(true)`
+  (kiểm tra ngay, báo kết quả kể cả khi đang là bản mới nhất, hỏi cài ngay kể cả đã bấm "Để sau").
+- Dòng trạng thái: `updater.status()`; tên bản đã tải: `updater.readyName()`.
+- **BẮT BUỘC nếu Cài đặt là Activity RIÊNG**: `onResume` gọi `updater.attach(this, listener)` + `updater.onResume()`, `onPause` gọi
+  `updater.detach(this)` — để hộp hỏi / màn hình cài hiện trên màn Cài đặt (không bị che sau màn chính), và `listener` được gọi mỗi khi
+  trạng thái đổi (đổi chữ trên nút ngay khi tải xong).
+- Cài đặt dựng bằng Java (như Tube 1.7.8 `SettingsActivity`):
   ```java
   header("Cập nhật app");
-  final TextView upInfo = text(MainActivity.inst != null && MainActivity.inst.updater != null ? MainActivity.inst.updater.status() : "", 14, 0xFFBBBBBB);
-  button("Kiểm tra cập nhật", "App tự kiểm tra bản mới mỗi 6 giờ, tự tải sẵn rồi hỏi cài.", new Runnable() { public void run() {
+  upInfo = text("", 14, 0xFFBBBBBB);
+  upBtn = button("Kiểm tra cập nhật", "App tự kiểm tra bản mới mỗi lần mở (sau ~30 giây), tự tải sẵn rồi hỏi cài.", new Runnable() { public void run() {
       MainActivity a = MainActivity.inst; if (a == null || a.updater == null) return;
-      a.updater.check(true);
-      upInfo.postDelayed(new Runnable() { public void run() { MainActivity b = MainActivity.inst; if (b != null) upInfo.setText(b.updater.status()); } }, 4000);
-  }}, false);
+      if (a.updater.isReady()) a.updater.install(); else a.updater.check(true);
+  }}, false);   // button() trả về Button
+  refreshUpdate();
+
+  void refreshUpdate() {   // gọi trong onResume và trong listener
+      MainActivity a = MainActivity.inst; if (upInfo == null || upBtn == null || a == null || a.updater == null) return;
+      upInfo.setText(a.updater.status());
+      upBtn.setText(a.updater.isReady() ? "⬇ Cập nhật ngay (bản " + a.updater.readyName() + ")" : "Kiểm tra cập nhật");
+  }
+  protected void onResume() { super.onResume(); MainActivity m = MainActivity.inst;
+      if (m != null && m.updater != null) { m.updater.attach(this, upListener); m.updater.onResume(); } refreshUpdate(); }
+  protected void onPause() { super.onPause(); MainActivity m = MainActivity.inst; if (m != null && m.updater != null) m.updater.detach(this); }
   ```
 - Cài đặt dựng bằng HTML trong WebView (như Hát Karaoke `ui.html`): thêm 2 hàm cầu nối
   ```java
-  @JavascriptInterface public void checkUpdate() { runOnUiThread(new Runnable() { public void run() { if (updater != null) updater.check(true); } }); }
+  @JavascriptInterface public void checkUpdate() { runOnUiThread(new Runnable() { public void run() { if (updater != null) { if (updater.isReady()) updater.install(); else updater.check(true); } } }); }
   @JavascriptInterface public String updateStatus() { return updater != null ? updater.status() : ""; }
+  @JavascriptInterface public String updateReady() { return updater != null && updater.isReady() ? updater.readyName() : ""; }   // khác "" → chữ nút "Cập nhật ngay"
   ```
   và 1 mục trong trang Cài đặt gọi `checkUpdate()`, hiện `updateStatus()` (đọc lại sau 4 giây và 12 giây).
 
@@ -156,7 +172,7 @@ if (updater != null) updater.onResume();
 
 | Hiện tượng | Nguyên nhân / cách xử lý |
 |---|---|
-| App không thấy bản mới | `versionCode` trong latest.json không lớn hơn bản đang cài; mã app trong code ≠ tên thư mục; chưa đủ 6 giờ (bấm "Kiểm tra cập nhật"); GitHub raw trễ vài phút sau khi push |
+| App không thấy bản mới | `versionCode` trong latest.json không lớn hơn bản đang cài; mã app trong code ≠ tên thư mục; mới mở app chưa tới 30 giây (bấm "Kiểm tra cập nhật"); GitHub raw trễ vài phút sau khi push |
 | "APK ký bằng khoá khác — từ chối" | APK phát hành ký sai khoá — build lại bằng đúng khoá của app (người dùng không cài đè được bản khác khoá) |
 | "APK tải về sai mã kiểm tra" | file APK trên nhánh `apk` khác file đã tính SHA-256 — chạy lại `phat-hanh.sh` |
 | Bấm Cập nhật mà không có màn hình cài | chưa cho phép nguồn không rõ (app tự mở màn hình cho phép); một số tivi box chặn cài ngoài cửa hàng → bật "Nguồn không xác định" cho app trong cài đặt của tivi; hoặc dùng nút "Mở trang tải" |
@@ -172,7 +188,7 @@ App dạng **web** (VD Mủ Cao Su — APK chỉ là vỏ mở trang web): KHÔN
 
 ```
 Hãy tích hợp TỰ CẬP NHẬT cho app này theo hướng dẫn cong-cu/HUONG-DAN-TICH-HOP.md trong repo GitHub nguyentai219/App-cap-nhat
-(thêm repo vào phiên với quyền push rồi clone). Mã app: <mã-app>. Kiểm tra mỗi 6 giờ, có nút "Kiểm tra cập nhật" trong Cài đặt,
+(thêm repo vào phiên với quyền push rồi clone). Mã app: <mã-app>. Kiểm tra mỗi lần mở app (sau ~30 giây) + 6 giờ / lần, có nút "Kiểm tra cập nhật" (tải xong thành "Cập nhật ngay") trong Cài đặt,
 cho phép "Để sau" (bắt buộc cập nhật chỉ khi tôi yêu cầu). Tăng phiên bản, build, chạy bài thử, phát hành lên repo bằng
 cong-cu/phat-hanh.sh (cả bản trước để giữ 2 bản), ghi quy tắc "mỗi bản mới tự đưa lên GitHub" vào biên bản bàn giao, rồi gửi tôi
 file .zip đầy đủ + .apk riêng. Bản đầu có tự cập nhật tôi sẽ cài tay 1 lần.
