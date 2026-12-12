@@ -1,18 +1,18 @@
 {
   "app": "tube",
-  "versionName": "1.7.8",
-  "versionCode": 43,
-  "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/tube/Tube-1.7.8.apk",
+  "versionName": "1.7.9",
+  "versionCode": 44,
+  "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/tube/Tube-1.7.9.apk",
   "page": "https://github.com/nguyentai219/App-cap-nhat/tree/apk/tube",
-  "sha256": "19bfdf0412da80ce50c750649a4f58d920a8239d96169111f1c65993fa97730d",
-  "size": 781042,
-  "notes": "Sửa: tải xong bản cập nhật mà không thấy chỗ cài. Nút trong Cài đặt đổi thành Cập nhật ngay; app kiểm tra bản mới mỗi lần mở.",
+  "sha256": "c5ab8dcdae2b6e4015d446d804ba581d68aa335e107f92c003f2477f29ba190f",
+  "size": 789234,
+  "notes": "Thêm bản quyền / hạn sử dụng (dùng thử 3 ngày, gia hạn bằng mã). Cài đặt có mục Hạn sử dụng hiện mã thiết bị.",
   "mandatory": false,
-  "date": "2026-12-12T11:38:34Z",
+  "date": "2026-12-12T11:55:11Z",
   "previous": {
-    "versionName": "1.7.7",
-    "versionCode": 42,
-    "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/tube/Tube-1.7.7.apk",
-    "sha256": "d7d2f52a4c5989e62f3858b8dd869fa3df5c624e41f19ebf689a5a63289c66f3"
+    "versionName": "1.7.8",
+    "versionCode": 43,
+    "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/tube/Tube-1.7.8.apk",
+    "sha256": "19bfdf0412da80ce50c750649a4f58d920a8239d96169111f1c65993fa97730d"
   }
 }
