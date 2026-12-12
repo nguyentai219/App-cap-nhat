@@ -53,6 +53,7 @@ TXT
   && for i in 1 2 3 4; do git push -q -f "$ORIGIN" apk:apk && break || sleep $((i*2)); done )
 rm -rf "$T"
 # 2. latest.json trên main
+mkdir -p "$APP"   # app mới phát hành lần đầu: chưa có thư mục trên main
 jq -n --arg app "$APP" --arg vn "$VN" --argjson vc "$VC" --arg apk "$URL" --arg page "$PAGE" --arg sha "$SHA" --argjson size "$SIZE" \
   --arg notes "$NOTES" --argjson must "$MUST" --arg date "$(date -u +%Y-%m-%dT%H:%M:%SZ)" --argjson prev "$PREV" \
   '{app:$app, versionName:$vn, versionCode:$vc, apk:$apk, page:$page, sha256:$sha, size:$size, notes:$notes, mandatory:$must, date:$date, previous:$prev}' \

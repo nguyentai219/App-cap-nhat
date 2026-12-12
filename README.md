@@ -7,6 +7,7 @@ Repo này **chỉ chứa file APK đã ký và thông tin phiên bản** để c
 |---|---|---|
 | Tube (xem video, phát nền, tải offline) | [`tube/latest.json`](tube/latest.json) | nhánh [`apk` → `tube/`](https://github.com/nguyentai219/App-cap-nhat/tree/apk/tube) |
 | Hát Karaoke (tivi box Android) | [`karaoke/latest.json`](karaoke/latest.json) | nhánh [`apk` → `karaoke/`](https://github.com/nguyentai219/App-cap-nhat/tree/apk/karaoke) |
+| Chọn bài Karaoke (app con chọn bài trên điện thoại) | [`chon-bai-karaoke/latest.json`](chon-bai-karaoke/latest.json) | nhánh [`apk` → `chon-bai-karaoke/`](https://github.com/nguyentai219/App-cap-nhat/tree/apk/chon-bai-karaoke) |
 | Tải Nhạc Video | [`tai-video/`](tai-video/) (chưa tích hợp) | — |
 
 ## Cách hoạt động
@@ -21,6 +22,6 @@ Repo này **chỉ chứa file APK đã ký và thông tin phiên bản** để c
 
 ## Phát hành (Claude làm sau mỗi lần cập nhật app)
 ```
-cong-cu/phat-hanh.sh <tube|karaoke|tai-video> <file.apk> <versionName> <versionCode> "<ghi chú>" [--bat-buoc]
+cong-cu/phat-hanh.sh <tube|karaoke|chon-bai-karaoke|tai-video> <file.apk> <versionName> <versionCode> "<ghi chú>" [--bat-buoc]
 ```
 Tích hợp tự cập nhật vào app mới: xem [`cong-cu/HUONG-DAN-TICH-HOP.md`](cong-cu/HUONG-DAN-TICH-HOP.md).
