@@ -1,18 +1,18 @@
 {
   "app": "tube",
-  "versionName": "1.8.3",
-  "versionCode": 48,
-  "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/tube/Tube-1.8.3.apk",
+  "versionName": "1.8.4",
+  "versionCode": 49,
+  "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/tube/Tube-1.8.4.apk",
   "page": "https://github.com/nguyentai219/App-cap-nhat/tree/apk/tube",
-  "sha256": "66430c76f34c2c492e731639c6a1f8eedd96bab9250a393749b104c44261c12e",
+  "sha256": "77d1569a7dd4f6eb8b0e74e75c55d3c76b8205c6e63192d40ad988ea723ec6fb",
   "size": 781042,
-  "notes": "Sửa lỗi mở app màn hình đen rồi thoát ngay. Thẻ Xem tiếp video đang xem dở hiện đúng đầu danh sách đề xuất ở trang chủ.",
+  "notes": "Xem tiếp video đang xem dở luôn bật: mở app là video xem dở nằm đầu trang chủ, bấm để phát tiếp lùi 10 giây.",
   "mandatory": false,
-  "date": "2026-12-14T11:17:31Z",
+  "date": "2026-12-14T11:31:27Z",
   "previous": {
-    "versionName": "1.8.2",
-    "versionCode": 47,
-    "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/tube/Tube-1.8.2.apk",
-    "sha256": "47562b5a4d65aa2f8f4fb13547328866cf88d247824a566fb93850e715687e67"
+    "versionName": "1.8.3",
+    "versionCode": 48,
+    "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/tube/Tube-1.8.3.apk",
+    "sha256": "66430c76f34c2c492e731639c6a1f8eedd96bab9250a393749b104c44261c12e"
   }
 }
