@@ -1,13 +1,18 @@
 {
   "app": "mu-cao-su",
-  "versionName": "3.4.6",
-  "versionCode": 1,
-  "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/mu-cao-su/MuCaoSuPro-3.4.6.apk",
+  "versionName": "3.4.7",
+  "versionCode": 2,
+  "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/mu-cao-su/MuCaoSuPro-3.4.7.apk",
   "page": "https://github.com/nguyentai219/App-cap-nhat/tree/apk/mu-cao-su",
-  "sha256": "ba7ed16c21f5a5ebee1c0bd97b8d0c6b4e65da2fbddb8bb153ebe86ff32157ea",
+  "sha256": "ef40cc1f48b59eb82a7286483e1820615cb19f91199b35da53e4e8c534c1ebcc",
   "size": 2840381,
-  "notes": "Bản đầu: APK đầy đủ (chạy khi mất mạng), bản quyền kiểm tra trên máy chủ, gửi lỗi cho nhà phát triển, tự cập nhật",
+  "notes": "Sửa ô Loại mủ hiện ký tự lạ (undefined undefined) sau khi khôi phục dữ liệu",
   "mandatory": false,
-  "date": "2026-12-14T04:57:48Z",
-  "previous": null
+  "date": "2026-12-14T05:52:17Z",
+  "previous": {
+    "versionName": "3.4.6",
+    "versionCode": 1,
+    "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/mu-cao-su/MuCaoSuPro-3.4.6.apk",
+    "sha256": "ba7ed16c21f5a5ebee1c0bd97b8d0c6b4e65da2fbddb8bb153ebe86ff32157ea"
+  }
 }
