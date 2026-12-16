@@ -1,18 +1,18 @@
 {
   "app": "tai-video",
-  "versionName": "1.0.9",
-  "versionCode": 10,
-  "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/tai-video/TaiNhacVideo-1.0.9.apk",
+  "versionName": "1.1.0",
+  "versionCode": 11,
+  "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/tai-video/TaiNhacVideo-1.1.0.apk",
   "page": "https://github.com/nguyentai219/App-cap-nhat/tree/apk/tai-video",
-  "sha256": "b6b444256a8aacca72087c8d98433bb9f35037fe8f94ea7ba1593f840603b321",
-  "size": 756588,
-  "notes": "Thêm Gửi lỗi cho nhà phát triển trong Cài đặt: tự quét lỗi mới nhất và gửi kèm nhật ký",
+  "sha256": "416294bb0036b0dd5367442c7b5ba7b7553f88cabeaef5beaea0dd1401bcff20",
+  "size": 768876,
+  "notes": "Lưu MP3 nhanh hơn nhiều (dùng nhiều nhân); tải TikTok/Facebook/X/Telegram 4 kết nối kiểu IDM có thanh tiến trình từng đoạn; mất mạng / tạm ngưng tải tiếp an toàn không hỏng file; nút mở thư mục file đã tải",
   "mandatory": false,
-  "date": "2026-12-12T01:26:49Z",
+  "date": "2026-12-16T07:08:00Z",
   "previous": {
-    "versionName": "1.0.8",
-    "versionCode": 9,
-    "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/tai-video/TaiNhacVideo-1.0.8.apk",
-    "sha256": "ce064f7e8416bd9032600abc0ec9e325d5e5348a7c4e44cce443e9da3b636be2"
+    "versionName": "1.0.9",
+    "versionCode": 10,
+    "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/tai-video/TaiNhacVideo-1.0.9.apk",
+    "sha256": "b6b444256a8aacca72087c8d98433bb9f35037fe8f94ea7ba1593f840603b321"
   }
 }
