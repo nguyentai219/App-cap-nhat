@@ -1,0 +1,13 @@
+{
+  "app": "khai-thue",
+  "versionName": "1.6.5",
+  "versionCode": 2,
+  "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/khai-thue/KhaiThue-1.6.5.apk",
+  "page": "https://github.com/nguyentai219/App-cap-nhat/tree/apk/khai-thue",
+  "sha256": "29a8fcccca5d1c88c38224726e5edb841137506a9b00c5361d78d808721c854b",
+  "size": 1193522,
+  "notes": "Bản đầy đủ đầu tiên: chạy như app thật (không cần Chrome), tự cập nhật, in/chia sẻ PDF tờ khai nhanh hơn",
+  "mandatory": false,
+  "date": "2026-12-16T00:39:10Z",
+  "previous": null
+}
