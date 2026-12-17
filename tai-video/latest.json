@@ -1,18 +1,18 @@
 {
   "app": "tai-video",
-  "versionName": "1.1.0",
-  "versionCode": 11,
-  "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/tai-video/TaiNhacVideo-1.1.0.apk",
+  "versionName": "1.1.1",
+  "versionCode": 12,
+  "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/tai-video/TaiNhacVideo-1.1.1.apk",
   "page": "https://github.com/nguyentai219/App-cap-nhat/tree/apk/tai-video",
-  "sha256": "416294bb0036b0dd5367442c7b5ba7b7553f88cabeaef5beaea0dd1401bcff20",
-  "size": 768876,
-  "notes": "Lưu MP3 nhanh hơn nhiều (dùng nhiều nhân); tải TikTok/Facebook/X/Telegram 4 kết nối kiểu IDM có thanh tiến trình từng đoạn; mất mạng / tạm ngưng tải tiếp an toàn không hỏng file; nút mở thư mục file đã tải",
+  "sha256": "cb72da3494daa8953ac2481e44fc91b61f7f79ebd2f4bd74887474a4ae0ed901",
+  "size": 781348,
+  "notes": "Thêm tab Trình duyệt: mở trang web bất kỳ, chặn quảng cáo, phát nền, điều khiển trên thông báo, thanh nút trình phát; nút Xem ngay trong bảng chọn tải",
   "mandatory": false,
-  "date": "2026-12-16T07:08:00Z",
+  "date": "2026-12-17T23:57:53Z",
   "previous": {
-    "versionName": "1.0.9",
-    "versionCode": 10,
-    "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/tai-video/TaiNhacVideo-1.0.9.apk",
-    "sha256": "b6b444256a8aacca72087c8d98433bb9f35037fe8f94ea7ba1593f840603b321"
+    "versionName": "1.1.0",
+    "versionCode": 11,
+    "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/tai-video/TaiNhacVideo-1.1.0.apk",
+    "sha256": "416294bb0036b0dd5367442c7b5ba7b7553f88cabeaef5beaea0dd1401bcff20"
   }
 }
