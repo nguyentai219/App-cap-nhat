@@ -1,18 +1,18 @@
 {
   "app": "tube",
-  "versionName": "1.8.7",
-  "versionCode": 52,
-  "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/tube/Tube-1.8.7.apk",
+  "versionName": "1.8.8",
+  "versionCode": 53,
+  "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/tube/Tube-1.8.8.apk",
   "page": "https://github.com/nguyentai219/App-cap-nhat/tree/apk/tube",
-  "sha256": "ecbb1ce86c732d95a4a11eb1b03930b5771ae6a9385760c1868763bc254e8fa1",
+  "sha256": "6b9efdcc2d42a6a6cb25dc18ccebc79c4ce12396a139474ef56afc4ca7c634a6",
   "size": 809837,
-  "notes": "Sửa lỗi 1.8.6: trang chủ hiện chữ mã lệnh, các chức năng của app trên trang YouTube không chạy.",
+  "notes": "Sửa nút tìm kiếm đè lên chữ YouTube ở thanh trên trên máy màn hẹp.",
   "mandatory": false,
-  "date": "2026-12-18T06:57:28Z",
+  "date": "2026-12-18T07:15:13Z",
   "previous": {
-    "versionName": "1.8.6",
-    "versionCode": 51,
-    "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/tube/Tube-1.8.6.apk",
-    "sha256": "3f15390332f8a56cb97ed41692724d3d5428397add4b6c5671c2cb7b717c38b4"
+    "versionName": "1.8.7",
+    "versionCode": 52,
+    "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/tube/Tube-1.8.7.apk",
+    "sha256": "ecbb1ce86c732d95a4a11eb1b03930b5771ae6a9385760c1868763bc254e8fa1"
   }
 }
