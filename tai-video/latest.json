@@ -1,18 +1,18 @@
 {
   "app": "tai-video",
-  "versionName": "1.1.1",
-  "versionCode": 12,
-  "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/tai-video/TaiNhacVideo-1.1.1.apk",
+  "versionName": "1.1.2",
+  "versionCode": 13,
+  "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/tai-video/TaiNhacVideo-1.1.2.apk",
   "page": "https://github.com/nguyentai219/App-cap-nhat/tree/apk/tai-video",
-  "sha256": "cb72da3494daa8953ac2481e44fc91b61f7f79ebd2f4bd74887474a4ae0ed901",
-  "size": 781348,
-  "notes": "Thêm tab Trình duyệt: mở trang web bất kỳ, chặn quảng cáo, phát nền, điều khiển trên thông báo, thanh nút trình phát; nút Xem ngay trong bảng chọn tải",
+  "sha256": "9b79f163cab101f163c544ef59f4c7c145c58a95446cc05e494a9d6d8a4ec4fb",
+  "size": 789540,
+  "notes": "Trình duyệt: nhấp đúp hai bên video để tua 10 giây, nút toàn màn hình trong góc video, tự bật tiếng; Facebook: chế độ xem video (ẩn bình luận nổi, nút thích) + các tập tiếp theo; kéo xuống ẩn thanh địa chỉ; nút tải màu vàng kéo đi được",
   "mandatory": false,
-  "date": "2026-12-17T23:57:53Z",
+  "date": "2026-12-18T00:28:09Z",
   "previous": {
-    "versionName": "1.1.0",
-    "versionCode": 11,
-    "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/tai-video/TaiNhacVideo-1.1.0.apk",
-    "sha256": "416294bb0036b0dd5367442c7b5ba7b7553f88cabeaef5beaea0dd1401bcff20"
+    "versionName": "1.1.1",
+    "versionCode": 12,
+    "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/tai-video/TaiNhacVideo-1.1.1.apk",
+    "sha256": "cb72da3494daa8953ac2481e44fc91b61f7f79ebd2f4bd74887474a4ae0ed901"
   }
 }
