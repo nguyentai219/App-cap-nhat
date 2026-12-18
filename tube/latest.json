@@ -1,18 +1,18 @@
 {
   "app": "tube",
-  "versionName": "1.8.4",
-  "versionCode": 49,
-  "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/tube/Tube-1.8.4.apk",
+  "versionName": "1.8.5",
+  "versionCode": 50,
+  "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/tube/Tube-1.8.5.apk",
   "page": "https://github.com/nguyentai219/App-cap-nhat/tree/apk/tube",
-  "sha256": "77d1569a7dd4f6eb8b0e74e75c55d3c76b8205c6e63192d40ad988ea723ec6fb",
-  "size": 781042,
-  "notes": "Xem tiếp video đang xem dở luôn bật: mở app là video xem dở nằm đầu trang chủ, bấm để phát tiếp lùi 10 giây.",
+  "sha256": "d02e6b64dd44d9fa07aea783a04d8afe99fdb3d1abd68f00f244be129ea3ea00",
+  "size": 801645,
+  "notes": "Thêm Trình duyệt: xem video ở trang web bất kỳ — chặn quảng cáo, phát nền khi tắt màn hình, điều khiển trên thông báo, nhấp đúp tua 10 giây. Mở bằng nút 🌐 Trình duyệt ở trang chủ hoặc menu ⋮.",
   "mandatory": false,
-  "date": "2026-12-14T11:31:27Z",
+  "date": "2026-12-18T03:15:15Z",
   "previous": {
-    "versionName": "1.8.3",
-    "versionCode": 48,
-    "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/tube/Tube-1.8.3.apk",
-    "sha256": "66430c76f34c2c492e731639c6a1f8eedd96bab9250a393749b104c44261c12e"
+    "versionName": "1.8.4",
+    "versionCode": 49,
+    "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/tube/Tube-1.8.4.apk",
+    "sha256": "77d1569a7dd4f6eb8b0e74e75c55d3c76b8205c6e63192d40ad988ea723ec6fb"
   }
 }
