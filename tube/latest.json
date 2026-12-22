@@ -1,18 +1,18 @@
 {
   "app": "tube",
-  "versionName": "1.9.0",
-  "versionCode": 55,
-  "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/tube/Tube-1.9.0.apk",
+  "versionName": "1.9.1",
+  "versionCode": 56,
+  "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/tube/Tube-1.9.1.apk",
   "page": "https://github.com/nguyentai219/App-cap-nhat/tree/apk/tube",
-  "sha256": "a276daab5e1ddd6791c750eb61abadab49f4a477813ec14e2243f647f8b04cd1",
+  "sha256": "10f61718a07e2c4fc8d3e287c90a13f7f35cdb43382499630c389f16c7b0e790",
   "size": 813933,
-  "notes": "Sửa bấm video đang xem dở (Đã xem gần đây, đề xuất) không chạy; nút Trang chủ thay logo YouTube ngoài trang chủ",
+  "notes": "Bảng Các phần khác có hình thu nhỏ, báo khi không tìm thấy tập tiếp theo; cập nhật hiện mũi tên đang tải / đã tải xong",
   "mandatory": false,
-  "date": "2026-12-18T08:33:33Z",
+  "date": "2026-12-22T21:40:58Z",
   "previous": {
-    "versionName": "1.8.9",
-    "versionCode": 54,
-    "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/tube/Tube-1.8.9.apk",
-    "sha256": "9b62185ede79b0b6890f00103bd705ae77779a74bd52b143e2bcba9957ee2d88"
+    "versionName": "1.9.0",
+    "versionCode": 55,
+    "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/tube/Tube-1.9.0.apk",
+    "sha256": "a276daab5e1ddd6791c750eb61abadab49f4a477813ec14e2243f647f8b04cd1"
   }
 }
