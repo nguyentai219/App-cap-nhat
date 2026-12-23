@@ -1,18 +1,18 @@
 {
   "app": "xo-so",
-  "versionName": "1.0.6",
-  "versionCode": 7,
-  "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/xo-so/XoSo-1.0.6.apk",
+  "versionName": "1.0.7",
+  "versionCode": 8,
+  "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/xo-so/XoSo-1.0.7.apk",
   "page": "https://github.com/nguyentai219/App-cap-nhat/tree/apk/xo-so",
-  "sha256": "355fdfcfd16ab115d29c2b3c223a6593fb3d038cc083b4185d56c4633972e32c",
+  "sha256": "f0d1177d0abb3a9985c66c356a3eb5366b002784afd8cbcacbb778e3aeee045b",
   "size": 497249,
-  "notes": "Thêm bánh răng Cài đặt (bản quyền và gia hạn, cập nhật), popup gia hạn thành công, số ngày còn lại ở cuối trang",
+  "notes": "Thêm lựa chọn Hôm Nay ở đầu danh sách ngày, bấm vào là hiện ngay các đài quay hôm nay",
   "mandatory": false,
-  "date": "2026-12-23T08:44:12Z",
+  "date": "2026-12-23T09:17:32Z",
   "previous": {
-    "versionName": "1.0.5",
-    "versionCode": 6,
-    "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/xo-so/XoSo-1.0.5.apk",
-    "sha256": "95a64949b57ec88b3327c7b62fe16f3f31a044c34c7b8a2748f766c43dadab0c"
+    "versionName": "1.0.6",
+    "versionCode": 7,
+    "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/xo-so/XoSo-1.0.6.apk",
+    "sha256": "355fdfcfd16ab115d29c2b3c223a6593fb3d038cc083b4185d56c4633972e32c"
   }
 }
