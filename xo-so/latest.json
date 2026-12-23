@@ -1,0 +1,13 @@
+{
+  "app": "xo-so",
+  "versionName": "1.0.4",
+  "versionCode": 5,
+  "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/xo-so/XoSo-1.0.4.apk",
+  "page": "https://github.com/nguyentai219/App-cap-nhat/tree/apk/xo-so",
+  "sha256": "382200b0ebe3111691be05b2f17beff9dd0dddf07f9f004dcb491dddf465d9da",
+  "size": 493153,
+  "notes": "Đổi tên app thành Xổ Số, thêm tự cập nhật và bản quyền",
+  "mandatory": false,
+  "date": "2026-12-23T05:30:03Z",
+  "previous": null
+}
