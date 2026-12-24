@@ -1,18 +1,18 @@
 {
   "app": "karaoke",
-  "versionName": "1.2.0",
-  "versionCode": 21,
-  "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/karaoke/HatKaraoke-1.2.0.apk",
+  "versionName": "1.2.1",
+  "versionCode": 22,
+  "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/karaoke/HatKaraoke-1.2.1.apk",
   "page": "https://github.com/nguyentai219/App-cap-nhat/tree/apk/karaoke",
-  "sha256": "9506ff735680eaffe0f5dd911c9295733a714493a109f5ea6c86bd280fd34755",
-  "size": 271648,
-  "notes": "Thêm tự cập nhật: app tự kiểm tra bản mới mỗi 6 giờ, tự tải sẵn rồi hỏi Cập nhật ngay / Để sau (không hỏi lúc đang hát); Cài đặt → Kiểm tra cập nhật; điện thoại chọn bài có nút ⬆📺.",
+  "sha256": "eeafb619bb072ad5d58b6d535c937295ef16ea7030a8e2b9b2906b6cba967e14",
+  "size": 279840,
+  "notes": "Đồng hồ bấm giờ chạy đúng; Nhạc · Phim giao diện riêng (danh sách phát, trộn bài, lặp lại); gửi lỗi cho nhà phát triển; kiểm tra cập nhật mỗi lần mở app",
   "mandatory": false,
-  "date": "2026-12-12T00:27:28Z",
+  "date": "2026-12-24T05:22:19Z",
   "previous": {
-    "versionName": "1.1.9",
-    "versionCode": 20,
-    "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/karaoke/HatKaraoke-1.1.9.apk",
-    "sha256": "f53483abe9fab1f3f92061e2039c8610f6cc1ccc2b2cdf82d7eadd832f22b2cd"
+    "versionName": "1.2.0",
+    "versionCode": 21,
+    "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/karaoke/HatKaraoke-1.2.0.apk",
+    "sha256": "9506ff735680eaffe0f5dd911c9295733a714493a109f5ea6c86bd280fd34755"
   }
 }
