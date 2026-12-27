@@ -1,18 +1,18 @@
 {
   "app": "quet-tai-lieu",
-  "versionName": "1.0.2",
-  "versionCode": 3,
-  "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/quet-tai-lieu/QuetTaiLieu-1.0.2.apk",
+  "versionName": "1.0.3",
+  "versionCode": 4,
+  "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/quet-tai-lieu/QuetTaiLieu-1.0.3.apk",
   "page": "https://github.com/nguyentai219/App-cap-nhat/tree/apk/quet-tai-lieu",
-  "sha256": "4d4b5dc68c3a63f90af9b95d885264cb41564b2d8a2a304aaa8ba6ef0cc690cb",
+  "sha256": "72e661c571cdc8ac3d31bc60971170ccd935b59805bc409e9bb5732c1e88eacc",
   "size": 1076222,
-  "notes": "Chữ rõ đều cả trang, bản In tối ưu đậm nét và sạch hơn; sửa lỗi không đọc được ảnh sau khi cắt gọt và lỗi không lưu",
+  "notes": "Tự nhận khung chính xác hơn: không bắt nhầm mã QR, bo sát mép thẻ, không dính viền nền",
   "mandatory": false,
-  "date": "2026-12-27T07:55:26Z",
+  "date": "2026-12-27T09:16:53Z",
   "previous": {
-    "versionName": "1.0.1",
-    "versionCode": 2,
-    "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/quet-tai-lieu/QuetTaiLieu-1.0.1.apk",
-    "sha256": "0634fc81ae19f67e67b65a0402e62d2b8db52c873c36c897afa6ba3480a4974d"
+    "versionName": "1.0.2",
+    "versionCode": 3,
+    "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/quet-tai-lieu/QuetTaiLieu-1.0.2.apk",
+    "sha256": "4d4b5dc68c3a63f90af9b95d885264cb41564b2d8a2a304aaa8ba6ef0cc690cb"
   }
 }
