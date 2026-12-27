@@ -1,13 +1,18 @@
 {
   "app": "quet-tai-lieu",
-  "versionName": "1.0.0",
-  "versionCode": 1,
-  "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/quet-tai-lieu/QuetTaiLieu-1.0.0.apk",
+  "versionName": "1.0.1",
+  "versionCode": 2,
+  "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/quet-tai-lieu/QuetTaiLieu-1.0.1.apk",
   "page": "https://github.com/nguyentai219/App-cap-nhat/tree/apk/quet-tai-lieu",
-  "sha256": "4cbbca25d9ee8c6195579b4151025c7540382f8f6ec5e32d782a60ac4d48e5da",
+  "sha256": "0634fc81ae19f67e67b65a0402e62d2b8db52c873c36c897afa6ba3480a4974d",
   "size": 1072126,
-  "notes": "Bản đầu tiên: quét tài liệu, ghép thẻ ID 2 hoặc 4 ảnh trên 1 trang, xuất PDF và ảnh",
+  "notes": "Sửa lỗi không đọc được ảnh sau khi cắt gọt và lỗi bấm Tiếp tục không lưu",
   "mandatory": false,
-  "date": "2026-12-27T07:40:42Z",
-  "previous": null
+  "date": "2026-12-27T07:51:39Z",
+  "previous": {
+    "versionName": "1.0.0",
+    "versionCode": 1,
+    "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/quet-tai-lieu/QuetTaiLieu-1.0.0.apk",
+    "sha256": "4cbbca25d9ee8c6195579b4151025c7540382f8f6ec5e32d782a60ac4d48e5da"
+  }
 }
