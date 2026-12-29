@@ -1,18 +1,18 @@
 {
   "app": "tube",
-  "versionName": "1.9.2",
-  "versionCode": 57,
-  "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/tube/Tube-1.9.2.apk",
+  "versionName": "1.9.3",
+  "versionCode": 58,
+  "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/tube/Tube-1.9.3.apk",
   "page": "https://github.com/nguyentai219/App-cap-nhat/tree/apk/tube",
-  "sha256": "832d9c1e08fd57e2f5c683f4ac567503ee485401765c0b276cd07b7508b5c93a",
-  "size": 813933,
-  "notes": "Tìm tập tiếp theo chính xác hơn (tên mỗi tập có phụ đề riêng, giao diện YouTube mới)",
+  "sha256": "b2e350f0ba2e1fd6f9b045fc3567dc34c3af5b1edd2e6cb5d36d24f354859f02",
+  "size": 818029,
+  "notes": "Nút thanh trên cách đều; kéo thanh thông báo lúc toàn màn hình ngang không bị về màn dọc; vuốt lên phóng to ổn định",
   "mandatory": false,
-  "date": "2026-12-26T19:00:42Z",
+  "date": "2026-12-29T14:23:13Z",
   "previous": {
-    "versionName": "1.9.1",
-    "versionCode": 56,
-    "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/tube/Tube-1.9.1.apk",
-    "sha256": "10f61718a07e2c4fc8d3e287c90a13f7f35cdb43382499630c389f16c7b0e790"
+    "versionName": "1.9.2",
+    "versionCode": 57,
+    "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/tube/Tube-1.9.2.apk",
+    "sha256": "832d9c1e08fd57e2f5c683f4ac567503ee485401765c0b276cd07b7508b5c93a"
   }
 }
