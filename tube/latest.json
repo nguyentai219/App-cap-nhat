@@ -1,18 +1,18 @@
 {
   "app": "tube",
-  "versionName": "1.9.5",
-  "versionCode": 60,
-  "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/tube/Tube-1.9.5.apk",
+  "versionName": "1.9.6",
+  "versionCode": 61,
+  "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/tube/Tube-1.9.6.apk",
   "page": "https://github.com/nguyentai219/App-cap-nhat/tree/apk/tube",
-  "sha256": "78bcc1a80a78964d64f355f0f4bcceb418d1d7e10c4609f6239f19b9f7fac28a",
+  "sha256": "e4ff558ba8757794d68987e62abf9ea884b4bc149a6035fe7457bbbe07761e62",
   "size": 822125,
-  "notes": "Khoá cảm ứng khoá toàn bộ (nút cứng, thanh kéo xuống); chạm 1 lần hiện ổ khoá, nhấp 2 lần để mở. Đang toàn màn hình ngang, xoay đứng lại tự về màn hình đứng.",
+  "notes": "Khoá cảm ứng không còn hộp Ghim màn hình: chạm 1 lần hiện ổ khoá, nhấp 2 lần để mở; vẫn chặn nút Quay lại, thanh kéo xuống, nút Màn hình chính / Đa nhiệm.",
   "mandatory": false,
-  "date": "2026-12-30T12:26:53Z",
+  "date": "2026-12-30T13:07:36Z",
   "previous": {
-    "versionName": "1.9.4",
-    "versionCode": 59,
-    "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/tube/Tube-1.9.4.apk",
-    "sha256": "41ffbd93212d21e1471568785ddd44eedc69d877eb7ac4a1cf0c9dcb2c18748f"
+    "versionName": "1.9.5",
+    "versionCode": 60,
+    "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/tube/Tube-1.9.5.apk",
+    "sha256": "78bcc1a80a78964d64f355f0f4bcceb418d1d7e10c4609f6239f19b9f7fac28a"
   }
 }
