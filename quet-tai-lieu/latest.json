@@ -1,18 +1,18 @@
 {
   "app": "quet-tai-lieu",
-  "versionName": "1.0.4",
-  "versionCode": 5,
-  "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/quet-tai-lieu/QuetTaiLieu-1.0.4.apk",
+  "versionName": "1.0.5",
+  "versionCode": 6,
+  "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/quet-tai-lieu/QuetTaiLieu-1.0.5.apk",
   "page": "https://github.com/nguyentai219/App-cap-nhat/tree/apk/quet-tai-lieu",
-  "sha256": "f559c2512b0795020f49996f39860aa53865f5a3de29fee52b5c2cf7b5159389",
-  "size": 1076222,
-  "notes": "Tự cắt thẻ chính xác hơn: không cắt mất dòng chữ sát mép, nhận khung theo màu thẻ và màu nền",
+  "sha256": "d5cc81826ba7cf4f9ece672d7bcb0f3cc19562fbe79f4f5d3f3d92c73bf2345e",
+  "size": 1080318,
+  "notes": "Bộ màu mới: Màu rõ nét, Màu sáng in và 5 kiểu đen trắng; màn Xuất đổi được bố cục nhiều trang, ID 2 hình, ID 4 hình và lưu file nén",
   "mandatory": false,
-  "date": "2026-12-27T09:32:59Z",
+  "date": "2026-12-31T09:17:05Z",
   "previous": {
-    "versionName": "1.0.3",
-    "versionCode": 4,
-    "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/quet-tai-lieu/QuetTaiLieu-1.0.3.apk",
-    "sha256": "72e661c571cdc8ac3d31bc60971170ccd935b59805bc409e9bb5732c1e88eacc"
+    "versionName": "1.0.4",
+    "versionCode": 5,
+    "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/quet-tai-lieu/QuetTaiLieu-1.0.4.apk",
+    "sha256": "f559c2512b0795020f49996f39860aa53865f5a3de29fee52b5c2cf7b5159389"
   }
 }
