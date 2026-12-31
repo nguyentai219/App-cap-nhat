@@ -1,18 +1,18 @@
 {
   "app": "trinh-phat-video",
-  "versionName": "1.1.4",
-  "versionCode": 15,
-  "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/trinh-phat-video/TrinhPhatVideo-1.1.4.apk",
+  "versionName": "1.1.5",
+  "versionCode": 16,
+  "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/trinh-phat-video/TrinhPhatVideo-1.1.5.apk",
   "page": "https://github.com/nguyentai219/App-cap-nhat/tree/apk/trinh-phat-video",
-  "sha256": "8ef91cd2b8220743a56561c273fbcb86d2e1d41efcb4fb4a2756f61066204947",
-  "size": 789540,
-  "notes": "Đổi tên app thành Trình Phát Tải Video",
+  "sha256": "c709b7ef5a1460c981f69a98f0223103d2b94128dcf0fa1af19e3beb7724533e",
+  "size": 797789,
+  "notes": "Thêm tab X riêng: X chạy như ứng dụng X đã cài (không mời tải app), đăng nhập Google/Apple, đăng bài kèm ảnh/video, phát nền, nút tải video bài X.",
   "mandatory": false,
-  "date": "2026-12-31T16:09:32Z",
+  "date": "2026-12-31T19:42:21Z",
   "previous": {
-    "versionName": "1.1.3",
-    "versionCode": 14,
-    "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/trinh-phat-video/TrinhPhatVideo-1.1.3.apk",
-    "sha256": "8adb50888191c90d0e90eaf36902c3825cceb8fa677d7aee1b9fec465d89af49"
+    "versionName": "1.1.4",
+    "versionCode": 15,
+    "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/trinh-phat-video/TrinhPhatVideo-1.1.4.apk",
+    "sha256": "8ef91cd2b8220743a56561c273fbcb86d2e1d41efcb4fb4a2756f61066204947"
   }
 }
