@@ -1,18 +1,18 @@
 {
   "app": "quet-tai-lieu",
-  "versionName": "1.0.6",
-  "versionCode": 7,
-  "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/quet-tai-lieu/QuetTaiLieu-1.0.6.apk",
+  "versionName": "1.0.7",
+  "versionCode": 8,
+  "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/quet-tai-lieu/QuetTaiLieu-1.0.7.apk",
   "page": "https://github.com/nguyentai219/App-cap-nhat/tree/apk/quet-tai-lieu",
-  "sha256": "00a486ccd6ae01ef5f2c947666300b88ab1f3182412452f7b5f7010597c366e9",
-  "size": 1084414,
-  "notes": "Trang 4 ảnh có đường kẻ chấm và dấu kéo ở đúng giữa để cắt đôi thành 2 tờ A5, mỗi tờ đủ mặt trước và mặt sau",
+  "sha256": "abb01c1abf9b57ad51df888603cbd71a56293d0cfc4dae7090dca820f732a556",
+  "size": 10727546,
+  "notes": "Thêm Làm đẹp AI (da, mặt, mắt, mày, tóc, nền, ánh sáng, độ nét), Ảnh thẻ đổi nền và ghép trang in; đường cắt chỉ còn 1 dấu kéo; tách riêng Bản quyền và Cài đặt",
   "mandatory": false,
-  "date": "2026-12-31T11:18:28Z",
+  "date": "2026-12-31T11:53:02Z",
   "previous": {
-    "versionName": "1.0.5",
-    "versionCode": 6,
-    "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/quet-tai-lieu/QuetTaiLieu-1.0.5.apk",
-    "sha256": "d5cc81826ba7cf4f9ece672d7bcb0f3cc19562fbe79f4f5d3f3d92c73bf2345e"
+    "versionName": "1.0.6",
+    "versionCode": 7,
+    "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/quet-tai-lieu/QuetTaiLieu-1.0.6.apk",
+    "sha256": "00a486ccd6ae01ef5f2c947666300b88ab1f3182412452f7b5f7010597c366e9"
   }
 }
