@@ -1,0 +1,13 @@
+{
+  "app": "trinh-phat-video",
+  "versionName": "1.1.3",
+  "versionCode": 14,
+  "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/trinh-phat-video/TrinhPhatVideo-1.1.3.apk",
+  "page": "https://github.com/nguyentai219/App-cap-nhat/tree/apk/trinh-phat-video",
+  "sha256": "8adb50888191c90d0e90eaf36902c3825cceb8fa677d7aee1b9fec465d89af49",
+  "size": 789540,
+  "notes": "Bản thứ hai của Tải Nhạc Video (đủ chức năng), cài song song được với app chính",
+  "mandatory": false,
+  "date": "2026-12-31T16:04:53Z",
+  "previous": null
+}
