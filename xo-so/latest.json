@@ -1,18 +1,18 @@
 {
   "app": "xo-so",
-  "versionName": "1.0.7",
-  "versionCode": 8,
-  "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/xo-so/XoSo-1.0.7.apk",
+  "versionName": "1.0.8",
+  "versionCode": 9,
+  "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/xo-so/XoSo-1.0.8.apk",
   "page": "https://github.com/nguyentai219/App-cap-nhat/tree/apk/xo-so",
-  "sha256": "f0d1177d0abb3a9985c66c356a3eb5366b002784afd8cbcacbb778e3aeee045b",
+  "sha256": "2152340c3ab50a8e192af32c1f3e206ca780295eb7bb215ab027d69f1a843c81",
   "size": 497249,
-  "notes": "Thêm lựa chọn Hôm Nay ở đầu danh sách ngày, bấm vào là hiện ngay các đài quay hôm nay",
+  "notes": "Dò được khi chỉ nhập 1, 2, 3 hoặc vài số cuối: báo giải trúng và các kết quả trùng đuôi cần nhập thêm số",
   "mandatory": false,
-  "date": "2026-12-23T09:17:32Z",
+  "date": "2027-01-01T10:39:41Z",
   "previous": {
-    "versionName": "1.0.6",
-    "versionCode": 7,
-    "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/xo-so/XoSo-1.0.6.apk",
-    "sha256": "355fdfcfd16ab115d29c2b3c223a6593fb3d038cc083b4185d56c4633972e32c"
+    "versionName": "1.0.7",
+    "versionCode": 8,
+    "apk": "https://raw.githubusercontent.com/nguyentai219/App-cap-nhat/apk/xo-so/XoSo-1.0.7.apk",
+    "sha256": "f0d1177d0abb3a9985c66c356a3eb5366b002784afd8cbcacbb778e3aeee045b"
   }
 }
